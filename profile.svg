@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 252" width="1080" height="252" role="img" aria-labelledby="title desc">
+  <title id="title">Samet Özdemir • Junior Software Developer</title>
+  <desc id="desc">Three isometric layers represent the interface, API and database.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#091525"/><stop offset="1" stop-color="#112e47"/></linearGradient>
+    <linearGradient id="tile" x2="1" y2="1"><stop stop-color="#146979"/><stop offset="1" stop-color="#0d324b"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.25" fill="#94d6fa" opacity=".18"/></pattern>
+    <path id="layer" d="M-115 0 Q-119 -3 -112 -6 L-8 -49 Q0 -52 8 -49 L112 -6 Q124 -1 112 5 L8 49 Q0 52 -8 49 Z"/>
+  </defs>
+  <rect width="1080" height="252" rx="18" fill="url(#sky)"/>
+  <path fill="url(#dots)" d="M620 0H1080V252H620Z"/>
+  <g font-family="Segoe UI,DejaVu Sans,Arial,sans-serif">
+    <g fill="#63eed3" font-size="20" font-family="monospace" letter-spacing="3"><text x="54" y="62">&gt;_ SAMETZDEMIR5</text></g>
+    <text x="50" y="140" fill="#f2f7fc" font-size="68" font-weight="700" letter-spacing="-2">Samet Özdemir</text>
+    <text x="54" y="195" font-size="31" fill="#b4cde5">Junior Software Developer</text>
+  </g>
+  <g transform="translate(845 0)" stroke-width="2.5" stroke-linejoin="round" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g stroke="#72a9fa" fill="none">
+      <path opacity=".65" d="M-208 162h49l58-26M105 139l48 23h56M-100 86l-56-28h-43M100 78l47-22h52"/>
+      <circle cx="-208" cy="162" r="5"/><circle cx="210" cy="162" r="5"/><circle cx="-199" cy="58" r="5"/><circle cx="199" cy="56" r="5"/>
+    </g>
+    <use xlink:href="#layer" y="169" fill="#173a62" stroke="#62baf7"/>
+    <use xlink:href="#layer" y="122" fill="#114358" stroke="#43d4d7"/>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="5s" repeatCount="indefinite"/>
+      <use xlink:href="#layer" y="84" fill="url(#tile)" stroke="#64f3d5"/>
+      <path d="M-24 72L-50 84L-24 96M24 72L50 84L24 96M9 66L-9 102" stroke="#a1ffea" stroke-width="6" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+</svg>
